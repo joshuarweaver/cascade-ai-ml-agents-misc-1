@@ -1,0 +1,2728 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "cascade-ai-ml-agents-misc-1",
+  "owner": {
+    "name": "Josh Weaver",
+    "email": "joshua.r.weaver@gmail.com"
+  },
+  "metadata": {
+    "description": "ai_ml_agents — misc (part 1)",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "avaloki108-claude-flow-web3",
+      "source": {
+        "source": "github",
+        "repo": "avaloki108/claude-flow----web3"
+      },
+      "description": "Enterprise agent orchestration platform for deploying intelligent multi-agent swarms with RAG integration and Claude Code support via MCP.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "distributed-agents",
+        "rag-integration",
+        "agent-orchestration",
+        "multi-agent",
+        "swarm-intelligence",
+        "rag",
+        "mcp"
+      ]
+    },
+    {
+      "name": "clearclown-claude-code-aida-red",
+      "source": {
+        "source": "github",
+        "repo": "clearclown/claude-code-aida-red"
+      },
+      "description": "Agent Integration & Development Architecture—framework for designing and orchestrating multi-agent systems.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "architecture",
+        "agent-design",
+        "integration-framework",
+        "agent",
+        "integration",
+        "development",
+        "framework"
+      ]
+    },
+    {
+      "name": "dansasser-claude-code-marketplace",
+      "source": {
+        "source": "github",
+        "repo": "dansasser/claude-code-marketplace"
+      },
+      "description": "Multi-agent development platform with code analysis, workflow automation, and context-saving features. Includes intelligent delegation to local Ollama models with 70%+ context savings.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "code-analysis",
+        "automation",
+        "marketplace",
+        "workflow",
+        "context-optimization"
+      ]
+    },
+    {
+      "name": "jmylchreest-aide",
+      "source": {
+        "source": "github",
+        "repo": "jmylchreest/aide"
+      },
+      "description": "Multi-agent orchestration framework with persistent memory and intelligent workflows for AI-driven coding assistance.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "memory-management",
+        "workflow",
+        "orchestration",
+        "multi-agent",
+        "memory",
+        "workflows",
+        "persistence"
+      ]
+    },
+    {
+      "name": "mariogiancini-conductor-protocol",
+      "source": {
+        "source": "github",
+        "repo": "MarioGiancini/conductor-protocol"
+      },
+      "description": "Multi-agent orchestration protocol for coordinating parallel Claude instances across complex tasks and workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "multi-agent",
+        "workflow-coordination",
+        "orchestration",
+        "coordination",
+        "claude",
+        "parallel"
+      ]
+    },
+    {
+      "name": "mbruhler-claude-orchestration",
+      "source": {
+        "source": "github",
+        "repo": "mbruhler/claude-orchestration"
+      },
+      "description": "Multi-agent workflow orchestration plugin enabling complex, coordinated AI agent interactions and sequential task execution in Claude.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "orchestration",
+        "multi-agent",
+        "workflow-automation",
+        "workflow",
+        "automation",
+        "claude"
+      ]
+    },
+    {
+      "name": "mikev10-olympus",
+      "source": {
+        "source": "github",
+        "repo": "mikev10/olympus"
+      },
+      "description": "Multi-agent orchestration framework for Claude Code enabling complex task delegation across specialized AI agents.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "multi-agent-system",
+        "task-delegation",
+        "agent",
+        "orchestration",
+        "multi-agent",
+        "framework",
+        "claude"
+      ]
+    },
+    {
+      "name": "nicepkg-ctxport",
+      "source": {
+        "source": "github",
+        "repo": "nicepkg/ctxpor"
+      },
+      "description": "Tool for rapidly assembling temporary AI agent teams based on task requirements. Automatically selects optimal team members from predefined agent pools.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "team-assembly",
+        "multi-agent",
+        "agent-team",
+        "collaboration",
+        "assembly",
+        "orchestration",
+        "workflow"
+      ]
+    },
+    {
+      "name": "replicas-group-skill",
+      "source": {
+        "source": "github",
+        "repo": "replicas-group/skill"
+      },
+      "description": "Multi-agent orchestration skill for coordinating distributed AI agent workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "workflow-orchestration",
+        "ai-agents",
+        "agents",
+        "orchestration",
+        "workflow",
+        "automation"
+      ]
+    },
+    {
+      "name": "ruvnet-ruflo",
+      "source": {
+        "source": "github",
+        "repo": "ruvnet/ruflo"
+      },
+      "description": "Enterprise multi-agent swarm platform enabling distributed autonomous workflows with RAG integration and Claude Code support.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "swarm-intelligence",
+        "rag-integration",
+        "agents",
+        "orchestration",
+        "swarms",
+        "rag",
+        "automation"
+      ]
+    },
+    {
+      "name": "s-hiraoku-synapse-a2a",
+      "source": {
+        "source": "github",
+        "repo": "s-hiraoku/synapse-a2a"
+      },
+      "description": "Multi-agent collaboration framework enabling Claude Code, Codex, and Gemini to communicate via Google A2A Protocol.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "integration",
+        "collaboration",
+        "interoperability"
+      ]
+    },
+    {
+      "name": "sherifkozman-the-llm-council",
+      "source": {
+        "source": "github",
+        "repo": "sherifkozman/the-llm-council"
+      },
+      "description": "Multi-LLM planning and development agent framework for coordinating multiple language models in complex projects.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "multi-llm",
+        "orchestration",
+        "planning",
+        "agent",
+        "framework",
+        "coordination"
+      ]
+    },
+    {
+      "name": "siliconagent-silicon-bot",
+      "source": {
+        "source": "github",
+        "repo": "siliconagent/silicon-bo"
+      },
+      "description": "Autonomous multi-agent workflow plugin for Claude Code with 7-phase development cycle and state persistence.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "workflow",
+        "multi-agent",
+        "automation",
+        "development-cycle",
+        "state"
+      ]
+    },
+    {
+      "name": "stellarlinkco-myclaude",
+      "source": {
+        "source": "github",
+        "repo": "stellarlinkco/myclaude"
+      },
+      "description": "Workflow orchestration system for coordinating multiple AI agents (Claude, Codex, Gemini, OpenCode). Enables complex multi-model automation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-coordination",
+        "workflow-automation",
+        "multi-model",
+        "agents",
+        "orchestration",
+        "workflow",
+        "multi-agent",
+        "automation"
+      ]
+    },
+    {
+      "name": "taiyousan15-taisun-agent",
+      "source": {
+        "source": "github",
+        "repo": "taiyousan15/taisun_agen"
+      },
+      "description": "Integrated development platform combining 68 skills, 85 agents, and 227 MCP tools for marketing automation and multi-channel orchestration.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "mcp-integration",
+        "marketing-automation",
+        "agent",
+        "mcp-tools",
+        "marketing",
+        "automation",
+        "integration"
+      ]
+    },
+    {
+      "name": "tbdng-compound-teams-plugin",
+      "source": {
+        "source": "github",
+        "repo": "tbdng/compound-teams-plugin"
+      },
+      "description": "Multi-agent orchestration system combining agent teams, ralph loops, and compound learning for scaled coding workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-teams",
+        "multi-agent",
+        "workflow-automation",
+        "teams",
+        "agent",
+        "orchestration",
+        "workflow",
+        "learning"
+      ]
+    },
+    {
+      "name": "team-attention-agent-council",
+      "source": {
+        "source": "github",
+        "repo": "team-attention/agent-council"
+      },
+      "description": "Multi-agent collaboration plugin orchestrating diverse AI agents (Codex, Gemini, etc.) for Claude Code with varied perspectives.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent-system",
+        "collaboration",
+        "agent-orchestration",
+        "multi-agent",
+        "orchestration",
+        "claude-code",
+        "agents"
+      ]
+    },
+    {
+      "name": "themagictower-grimoires",
+      "source": {
+        "source": "github",
+        "repo": "TheMagicTower/Grimoires"
+      },
+      "description": "Multi-AI agent orchestration plugin package for Claude Code enabling complex collaborative reasoning.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent-orchestration",
+        "ai-collaboration",
+        "complex-reasoning",
+        "multi-agent",
+        "orchestration",
+        "collaboration",
+        "reasoning",
+        "automation"
+      ]
+    },
+    {
+      "name": "thrashr888-allbeads",
+      "source": {
+        "source": "github",
+        "repo": "thrashr888/AllBeads"
+      },
+      "description": "Boss repository architecture pattern for orchestrating multiple repos and AI agents in complex distributed workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "repo-orchestration",
+        "architecture-pattern",
+        "agent-coordination",
+        "orchestration",
+        "multi-repo",
+        "architecture",
+        "agents",
+        "coordination"
+      ]
+    },
+    {
+      "name": "tiboxtibo-custom-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "tiboxtibo/custom-claude-plugins"
+      },
+      "description": "Advanced multi-agent orchestration system with 8 agents, 10 commands, interactive mode, and smart pre-commit hooks.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "workflow-automation",
+        "orchestration",
+        "agents",
+        "automation",
+        "plugins",
+        "workflow"
+      ]
+    },
+    {
+      "name": "toskysun-sub-agents",
+      "source": {
+        "source": "github",
+        "repo": "Toskysun/sub-agents"
+      },
+      "description": "Collection of intelligent sub-agents for Claude Code, enabling autonomous task execution and multi-agent collaboration for complex workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "task-automation",
+        "ai-coordination",
+        "agents",
+        "claude",
+        "automation",
+        "ai",
+        "collaboration"
+      ]
+    },
+    {
+      "name": "und3rf10w-claude-litter",
+      "source": {
+        "source": "github",
+        "repo": "Und3rf10w/claude-litter"
+      },
+      "description": "Agent team and swarm management interface with terminal support for coordinating multiple AI assistants.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-management",
+        "orchestration",
+        "terminal",
+        "swarm",
+        "agent",
+        "management",
+        "team"
+      ]
+    },
+    {
+      "name": "zephyrpersonal-oh-my-claude-code",
+      "source": {
+        "source": "github",
+        "repo": "zephyrpersonal/oh-my-claude-code"
+      },
+      "description": "Multi-agent orchestration system for Claude Code with Ultrawork mode, inspired by oh-my-opencode framework.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "orchestration",
+        "advanced-automation",
+        "multi-agent",
+        "ultrawork",
+        "automation",
+        "agents"
+      ]
+    },
+    {
+      "name": "aradotso-trending-skills-37",
+      "source": {
+        "source": "github",
+        "repo": "aradotso/trending-skills"
+      },
+      "description": "Claude skill for coordinating multiple agents in collaborative novel writing. Manages character consistency, plot coherence, and multi-perspective narrative generation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "creative-writing",
+        "multi-agent",
+        "content-generation",
+        "writing",
+        "creative",
+        "storytelling",
+        "collaboration"
+      ]
+    },
+    {
+      "name": "ashchupliak-dream-team",
+      "source": {
+        "source": "github",
+        "repo": "ashchupliak/dream-team"
+      },
+      "description": "Multi-agent AI development team plugins enabling collaborative coding workflows in Claude Code.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "collaboration",
+        "development",
+        "ai-team"
+      ]
+    },
+    {
+      "name": "cheluen-droids-workflow",
+      "source": {
+        "source": "github",
+        "repo": "cheluen/droids-workflow"
+      },
+      "description": "Multi-agent workflow system for Claude Code that automates analysis, code generation, testing, and review cycles. Inspired by Factory.ai's agentic approach.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "workflow-automation",
+        "code-review",
+        "agent-orchestration",
+        "multi-agent",
+        "workflow",
+        "automation",
+        "testing",
+        "review"
+      ]
+    },
+    {
+      "name": "covayurt-awesome-agent-toolkit",
+      "source": {
+        "source": "github",
+        "repo": "COvayurt/awesome-agent-toolk"
+      },
+      "description": "Multi-agent toolkit compatible with Claude Code, Gemini CLI, Cursor, and any MCP-compatible platform for AI-assisted development.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "cross-platform",
+        "development",
+        "multi-agent",
+        "toolkit",
+        "claude code",
+        "mcp"
+      ]
+    },
+    {
+      "name": "deevsdeevs-agent-system",
+      "source": {
+        "source": "github",
+        "repo": "DeevsDeevs/agent-system"
+      },
+      "description": "A multi-agent framework designed to boost engineer productivity and collaboration for complex development tasks.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "engineering-automation",
+        "development-ops",
+        "agent",
+        "system",
+        "framework",
+        "multi-agent",
+        "productivity"
+      ]
+    },
+    {
+      "name": "dot-do-workers",
+      "source": {
+        "source": "github",
+        "repo": "dot-do/workers"
+      },
+      "description": "Platform for collaborative AI agents, code execution, and human oversight in distributed work processes.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "collaboration",
+        "execution",
+        "workers",
+        "agents",
+        "code-execution",
+        "platform"
+      ]
+    },
+    {
+      "name": "equilateral-ai-equilateral-agents-open-core",
+      "source": {
+        "source": "github",
+        "repo": "Equilateral-AI/equilateral-agents-open-core"
+      },
+      "description": "Production-ready multi-agent orchestration platform with revolutionary architecture for enterprise development automation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-platform",
+        "orchestration",
+        "enterprise-automation",
+        "agent-orchestration",
+        "enterprise",
+        "automation",
+        "multi-agent",
+        "production"
+      ]
+    },
+    {
+      "name": "gantisstorm-claude-code-pair-planning-framework",
+      "source": {
+        "source": "github",
+        "repo": "GantisStorm/claude-code-pair-planning-framework"
+      },
+      "description": "Pluggable multi-agent planning framework for Claude Code allowing engine swapping (Claude, RepoPrompt, Codex) while maintaining discovery and execution patterns.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "planning-framework",
+        "multi-model",
+        "planning",
+        "multi-agent",
+        "framework",
+        "orchestration",
+        "pluggable"
+      ]
+    },
+    {
+      "name": "gsornsen-mycelium",
+      "source": {
+        "source": "github",
+        "repo": "gsornsen/mycelium"
+      },
+      "description": "Framework for distributed intelligent systems and multi-agent coordination in Claude Code.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-coordination",
+        "distributed-systems",
+        "framework",
+        "distributed",
+        "intelligence",
+        "agents",
+        "coordination"
+      ]
+    },
+    {
+      "name": "hongbietcode-synthetic-claude",
+      "source": {
+        "source": "github",
+        "repo": "hongbietcode/synthetic-claude"
+      },
+      "description": "Extensible Claude Code plugin enabling multi-agent debate and reasoning with specialized agent coordination.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent-systems",
+        "reasoning",
+        "debate-framework",
+        "multi-agent",
+        "debate",
+        "agents"
+      ]
+    },
+    {
+      "name": "hosungyou-diverga",
+      "source": {
+        "source": "github",
+        "repo": "HosungYou/Diverga"
+      },
+      "description": "Framework of 44 specialized AI research agents using divergent thinking methodology with human checkpoints, alternative exploration, and parallel execution.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "research-automation",
+        "multi-agent",
+        "decision-support",
+        "research",
+        "agents",
+        "methodology",
+        "analysis",
+        "ideation"
+      ]
+    },
+    {
+      "name": "jackscammell-parliament-of-chaos",
+      "source": {
+        "source": "github",
+        "repo": "JackScammell/Parliament-Of-Chaos"
+      },
+      "description": "AI-powered code review plugin that summons multiple specialized agents to debate, design, and refine code through structured critique.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "code-review",
+        "multi-agent",
+        "ai-critique",
+        "ai-debate",
+        "design",
+        "refinement",
+        "agents"
+      ]
+    },
+    {
+      "name": "jamsajones-claude-squad",
+      "source": {
+        "source": "github",
+        "repo": "jamsajones/claude-squad"
+      },
+      "description": "Multi-agent subagents system for Claude Code enabling full-stack development automation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "full-stack-dev",
+        "automation",
+        "agents",
+        "subagents",
+        "full-stack"
+      ]
+    },
+    {
+      "name": "jpoutrin-product-forge",
+      "source": {
+        "source": "github",
+        "repo": "jpoutrin/product-forge"
+      },
+      "description": "Multi-agent development marketplace plugin enabling professional-grade collaborative coding workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent-dev",
+        "collaboration",
+        "workflow",
+        "multi-agent",
+        "development",
+        "marketplace",
+        "team"
+      ]
+    },
+    {
+      "name": "kks0488-vibe-claude",
+      "source": {
+        "source": "github",
+        "repo": "kks0488/vibe-claude"
+      },
+      "description": "Self-evolving multi-agent system for Claude Code that enables intuitive, flow-based development without rigid planning.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "claude-code",
+        "ai-orchestration",
+        "claude code",
+        "ai",
+        "self-evolving",
+        "agents"
+      ]
+    },
+    {
+      "name": "michael-harris-devteam",
+      "source": {
+        "source": "github",
+        "repo": "michael-harris/devteam"
+      },
+      "description": "Automates software development sprints with multi-agent Claude workflows for planning and execution. Useful for engineering teams managing large codebases.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "code-orchestration",
+        "automation",
+        "sprint-management",
+        "development",
+        "sprints",
+        "multi-agent",
+        "planning"
+      ]
+    },
+    {
+      "name": "seokan-jeong-team-shinchan",
+      "source": {
+        "source": "github",
+        "repo": "seokan-jeong/team-shinchan"
+      },
+      "description": "Orchestrate 15 character-based agents that debate, plan, execute, and learn together for collaborative problem-solving.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agents",
+        "orchestration",
+        "multi-agent",
+        "collaboration",
+        "automation",
+        "team"
+      ]
+    },
+    {
+      "name": "seth-schultz-orchestr8",
+      "source": {
+        "source": "github",
+        "repo": "seth-schultz/orchestr8"
+      },
+      "description": "AI-powered development platform that transforms Claude Code into a complete software engineering team with orchestrated agent collaboration.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "orchestration",
+        "team-collaboration",
+        "ai-agents",
+        "software-engineering",
+        "development",
+        "automation"
+      ]
+    },
+    {
+      "name": "astrosteveo-auto-dev",
+      "source": {
+        "source": "github",
+        "repo": "astrosteveo/auto-dev"
+      },
+      "description": "Autonomous development system with project state management and intelligent task orchestration for continuous deployment.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "autonomous-dev",
+        "devops",
+        "orchestration",
+        "autonomous",
+        "development",
+        "state-management",
+        "automation"
+      ]
+    },
+    {
+      "name": "avovello-cc-plugins",
+      "source": {
+        "source": "github",
+        "repo": "avovello/cc-plugins"
+      },
+      "description": "Comprehensive collection of R&D lifecycle plugins for Claude Code including intelligent processing loops and specialized agents for development workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "workflow-automation",
+        "agent-framework",
+        "professional-dev",
+        "development",
+        "r&d",
+        "workflow",
+        "agents",
+        "processing"
+      ]
+    },
+    {
+      "name": "baxtercooper-nexus",
+      "source": {
+        "source": "github",
+        "repo": "BaxterCooper/nexus"
+      },
+      "description": "Subagent orchestration tools with observability for managing complex multi-agent workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-management",
+        "observability",
+        "workflow",
+        "orchestration",
+        "agents",
+        "subagent",
+        "coordination"
+      ]
+    },
+    {
+      "name": "bradtaylorsf-alphaagent-team",
+      "source": {
+        "source": "github",
+        "repo": "bradtaylorsf/alphaagent-team"
+      },
+      "description": "Public collection of agents, skills, hooks, and MCP servers compatible with the alphaagent harness.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agents",
+        "mcp",
+        "orchestration",
+        "skills",
+        "mcp-servers",
+        "hooks"
+      ]
+    },
+    {
+      "name": "brendanwhit-superintendent",
+      "source": {
+        "source": "github",
+        "repo": "brendanwhit/superintenden"
+      },
+      "description": "Clean room orchestrator for spawning and managing autonomous Claude agents in isolated Docker sandboxes.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "containerization",
+        "multi-agent",
+        "orchestrator",
+        "agent",
+        "docker",
+        "sandbox",
+        "autonomous"
+      ]
+    },
+    {
+      "name": "ggprompts-tabzbeads",
+      "source": {
+        "source": "github",
+        "repo": "GGPrompts/TabzBeads"
+      },
+      "description": "Conductor plugin for orchestrating multi-session Claude development with bead-based coordination patterns.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "session-orchestration",
+        "multi-agent",
+        "conductor",
+        "orchestration",
+        "multi-session",
+        "coordination"
+      ]
+    },
+    {
+      "name": "ivankristianto-k2-dev",
+      "source": {
+        "source": "github",
+        "repo": "ivankristianto/k2-dev"
+      },
+      "description": "Enterprise plugin for orchestrating multiple specialized agents with workflow integration, quality gates, and collaborative development.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "workflow-management",
+        "multiagent",
+        "orchestration",
+        "enterprise",
+        "workflow",
+        "quality-assurance"
+      ]
+    },
+    {
+      "name": "leclabs-agent-toolkit",
+      "source": {
+        "source": "github",
+        "repo": "leclabs/agent-toolk"
+      },
+      "description": "Essential Claude Code plugin marketplace for reliable agent-led workflow orchestration. Specialized toolkit for multi-agent automation and coordination.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-automation",
+        "workflow-orchestration",
+        "multi-agent",
+        "agents",
+        "workflow",
+        "orchestration",
+        "automation",
+        "toolkit"
+      ]
+    },
+    {
+      "name": "macroman5-claude-code-workflow-plugins",
+      "source": {
+        "source": "github",
+        "repo": "MacroMan5/claude-code-workflow-plugins"
+      },
+      "description": "Comprehensive plugin suite adding composable workflows, project memory, sub-agents, and lifecycle hooks to Claude Code.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "workflow-automation",
+        "multi-agent",
+        "memory-management",
+        "workflows",
+        "agents",
+        "memory",
+        "lifecycle",
+        "orchestration"
+      ]
+    },
+    {
+      "name": "p47phoenix-claude-plugins",
+      "source": {
+        "source": "github",
+        "repo": "P47Phoenix/Claude-Plugins"
+      },
+      "description": "Collection of plugins for building production-grade Claude Code extensions and agentic workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "production-ready",
+        "workflow-automation",
+        "production",
+        "agentic",
+        "workflow",
+        "extensions",
+        "plugins"
+      ]
+    },
+    {
+      "name": "peterfile-devpilot-agents",
+      "source": {
+        "source": "github",
+        "repo": "PeterFile/devpilot-agents"
+      },
+      "description": "Professional development framework with 16+ specialized agents and Requirements-Driven/BMAD methodologies for structured engineering teams.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "software-development",
+        "workflow-automation",
+        "multi-agent",
+        "development-workflow",
+        "requirements-driven",
+        "bmad",
+        "agents",
+        "automation"
+      ]
+    },
+    {
+      "name": "rawe-claude-agent-orchestrator",
+      "source": {
+        "source": "github",
+        "repo": "rawe/claude-agent-orchestrator"
+      },
+      "description": "Orchestration system for specialized Claude Code agents with plugin support, subagents, and MCP server integration.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "multi-agent-system",
+        "mcp-integration",
+        "orchestration",
+        "agents",
+        "subagents",
+        "mcp",
+        "plugins"
+      ]
+    },
+    {
+      "name": "scooter-lacroix-maestro",
+      "source": {
+        "source": "github",
+        "repo": "scooter-lacroix/Maestro"
+      },
+      "description": "AI-native development platform converting chat-based coding into structured workflows with code intelligence, spec-driven planning, and agent orchestration.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "ai-workflow",
+        "code-generation",
+        "agent-orchestration",
+        "ai-platform",
+        "workflow",
+        "spec-driven",
+        "code-intelligence"
+      ]
+    },
+    {
+      "name": "shunsukehayashi-miyabi",
+      "source": {
+        "source": "github",
+        "repo": "ShunsukeHayashi/Miyab"
+      },
+      "description": "Agentic development framework that generates production code from GitHub issues using multi-agent orchestration, MCP, and Claude Code integration.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agentic-dev",
+        "multi-agent",
+        "code-generation",
+        "agent",
+        "automation",
+        "development",
+        "orchestration"
+      ]
+    },
+    {
+      "name": "sudocode-ai-sudocode",
+      "source": {
+        "source": "github",
+        "repo": "sudocode-ai/sudocode"
+      },
+      "description": "Lightweight agent orchestration tool embedded in your repo for managing AI-powered workflows and tasks.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "workflow-automation",
+        "dev-tools",
+        "orchestration",
+        "agents",
+        "workflow",
+        "automation",
+        "development"
+      ]
+    },
+    {
+      "name": "twofoldtech-dakota-orc",
+      "source": {
+        "source": "github",
+        "repo": "twofoldtech-dakota/ORC"
+      },
+      "description": "Multi-agent system for autonomous software development with task coordination and intelligent agent routing.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "autonomous-dev",
+        "task-management",
+        "orchestration",
+        "multi-agent",
+        "autonomous",
+        "development",
+        "workflow"
+      ]
+    },
+    {
+      "name": "yannickloth-claude-router-system",
+      "source": {
+        "source": "github",
+        "repo": "yannickloth/claude-router-system"
+      },
+      "description": "Reusable intelligent routing architecture for Claude Code with IVP support, agent delegation, and cost optimization.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "orchestration",
+        "cost-control",
+        "routing",
+        "delegation",
+        "cost-optimization",
+        "architecture"
+      ]
+    },
+    {
+      "name": "mu4farooqi-superwiser",
+      "source": {
+        "source": "github",
+        "repo": "mu4farooqi/superwiser"
+      },
+      "description": "Learning plugin that builds persistent context graphs from user corrections and preferences to personalize Claude's coding behavior.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "machine-learning",
+        "personalization",
+        "memory",
+        "learning",
+        "preferences",
+        "context"
+      ]
+    },
+    {
+      "name": "nextfrontierbuilds-elite-longterm-memory",
+      "source": {
+        "source": "github",
+        "repo": "nextfrontierbuilds/elite-longterm-memory"
+      },
+      "description": "A persistent memory system for AI agents that stores and retrieves contextual information across extended conversations and sessions.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "memory-system",
+        "context-management",
+        "persistence",
+        "memory",
+        "context",
+        "agent",
+        "storage"
+      ]
+    },
+    {
+      "name": "nhevers-moltbrain",
+      "source": {
+        "source": "github",
+        "repo": "nhevers/MoltBrain"
+      },
+      "description": "Long-term memory system for agent frameworks that automatically learns and recalls project context across sessions.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "memory-system",
+        "agent-augmentation",
+        "context-persistence",
+        "agent-framework",
+        "context-management",
+        "learning",
+        "persistence"
+      ]
+    },
+    {
+      "name": "obra-episodic-memory",
+      "source": {
+        "source": "github",
+        "repo": "obra/episodic-memory"
+      },
+      "description": "Development marketplace plugin for episodic memory capabilities. Enables AI agents to maintain and access sequential memory of events and interactions.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "memory-system",
+        "agent-capability",
+        "episodic-memory",
+        "agent-memory",
+        "plugin"
+      ]
+    },
+    {
+      "name": "open-horizon-labs-wm",
+      "source": {
+        "source": "github",
+        "repo": "open-horizon-labs/wm"
+      },
+      "description": "Plugin providing persistent working memory and context management for Claude Code and AI coding assistants.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "memory-management",
+        "context-persistence",
+        "ai-assist",
+        "memory",
+        "context management",
+        "persistence",
+        "coding assistant"
+      ]
+    },
+    {
+      "name": "roboticforce-sugar",
+      "source": {
+        "source": "github",
+        "repo": "roboticforce/sugar"
+      },
+      "description": "Persistent memory system for AI coding agents enabling cross-session context retention and autonomous task execution.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "ai-agents",
+        "memory-management",
+        "automation",
+        "memory",
+        "context",
+        "agent",
+        "persistence",
+        "autonomous-execution"
+      ]
+    },
+    {
+      "name": "runablehq-memory",
+      "source": {
+        "source": "github",
+        "repo": "runablehq/memory"
+      },
+      "description": "Persistent memory management skills for Claude agents, enabling context retention and state management across sessions.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "memory-management",
+        "state-persistence",
+        "agent-framework",
+        "memory",
+        "state management",
+        "persistence",
+        "context",
+        "agents"
+      ]
+    },
+    {
+      "name": "swannysec-context-keeper",
+      "source": {
+        "source": "github",
+        "repo": "swannysec/context-keeper"
+      },
+      "description": "Text file-based memory system for AI agents to maintain persistent state and context across sessions.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "memory-management",
+        "persistence",
+        "memory",
+        "context",
+        "state-management"
+      ]
+    },
+    {
+      "name": "verygoodplugins-mcp-automem",
+      "source": {
+        "source": "github",
+        "repo": "verygoodplugins/mcp-automem"
+      },
+      "description": "Graph-vector memory service providing AI assistants with durable, relational memory for context awareness.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "memory-system",
+        "knowledge-graph",
+        "context",
+        "memory",
+        "graph",
+        "vector",
+        "persistence"
+      ]
+    },
+    {
+      "name": "vieko-bonfire",
+      "source": {
+        "source": "github",
+        "repo": "vieko/bonfire"
+      },
+      "description": "Persistent memory system for Claude Code that retains conversation history and context across sessions.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "persistent-memory",
+        "context-management",
+        "conversation-history",
+        "memory-persistence",
+        "context-retention",
+        "ai-partner",
+        "continuity"
+      ]
+    },
+    {
+      "name": "youhai020616-agentmind",
+      "source": {
+        "source": "github",
+        "repo": "Youhai020616/Agentmind"
+      },
+      "description": "Self-learning memory system for AI agents that enables persistent knowledge and improved understanding over time.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-memory",
+        "learning",
+        "personalization",
+        "memory-system",
+        "agent-learning",
+        "persistence",
+        "ai-agent"
+      ]
+    },
+    {
+      "name": "abilityai-trinity",
+      "source": {
+        "source": "github",
+        "repo": "Abilityai/trinity"
+      },
+      "description": "Deep agent orchestration platform for deploying, orchestrating, and governing autonomous AI systems on sovereign infrastructure.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "infrastructure",
+        "governance",
+        "orchestration",
+        "agents",
+        "sovereign",
+        "autonomous"
+      ]
+    },
+    {
+      "name": "coalesce-labs-catalyst",
+      "source": {
+        "source": "github",
+        "repo": "coalesce-labs/catalys"
+      },
+      "description": "Token-efficient workspace with parallel agents and persistent memory, supporting research-to-validation workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "workflow-management",
+        "memory",
+        "parallel-agents",
+        "memory-persistence",
+        "workflow",
+        "efficiency"
+      ]
+    },
+    {
+      "name": "enzokro-crinzo-plugins",
+      "source": {
+        "source": "github",
+        "repo": "enzokro/crinzo-plugins"
+      },
+      "description": "Claude Code orchestrator that builds persistent knowledge across sessions for intelligent task execution.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "orchestration",
+        "knowledge-management",
+        "learning",
+        "knowledge",
+        "persistent",
+        "automation"
+      ]
+    },
+    {
+      "name": "fusengine-agents",
+      "source": {
+        "source": "github",
+        "repo": "fusengine/agents"
+      },
+      "description": "Development framework featuring cognitive automation and collaborative agent systems. Redefines development through AI-powered agent coordination.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "ai-agents",
+        "automation",
+        "collaborative-systems",
+        "cognitive-automation",
+        "agents",
+        "collaboration",
+        "development"
+      ]
+    },
+    {
+      "name": "panniantong-agent-reach",
+      "source": {
+        "source": "github",
+        "repo": "panniantong/agent-reach"
+      },
+      "description": "Expands AI agent capabilities to reach external systems, APIs, and services for autonomous task execution across platforms.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "api-integration",
+        "agent",
+        "api integration",
+        "automation",
+        "external systems",
+        "orchestration"
+      ]
+    },
+    {
+      "name": "roasbeef-substrate",
+      "source": {
+        "source": "github",
+        "repo": "Roasbeef/substrate"
+      },
+      "description": "Orchestration platform for managing Claude Code agents with mail, messaging, code review, and persistent lifecycle hooks.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "code-review",
+        "automation",
+        "substrate",
+        "agents",
+        "orchestration",
+        "messaging"
+      ]
+    },
+    {
+      "name": "thebrownproject-space-agents",
+      "source": {
+        "source": "github",
+        "repo": "thebrownproject/space-agents"
+      },
+      "description": "Framework for orchestrating multiple Claude Code agents to work together on complex, multi-step tasks.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "multi-agent-systems",
+        "workflow-coordination",
+        "orchestration",
+        "agents",
+        "multi-agent",
+        "framework",
+        "coordination"
+      ]
+    },
+    {
+      "name": "ursisterbtw-ccprompts",
+      "source": {
+        "source": "github",
+        "repo": "ursisterbtw/ccprompts"
+      },
+      "description": "Practical Claude Code commands and subagents for building AI-powered automation workflows and agent orchestration.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "ai-automation",
+        "agent-orchestration",
+        "commands",
+        "claude-code",
+        "agents",
+        "subagents",
+        "workflow"
+      ]
+    },
+    {
+      "name": "alibaba-flyai-flyai-skill",
+      "source": {
+        "source": "github",
+        "repo": "alibaba-flyai/flyai-skill"
+      },
+      "description": "AI skill framework for building and deploying intelligent automation workflows. Designed for developers integrating AI capabilities into applications.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "ai-framework",
+        "workflow-automation",
+        "skill-builder",
+        "ai",
+        "skill",
+        "automation",
+        "workflow",
+        "framework"
+      ]
+    },
+    {
+      "name": "cloudai-x-claude-workflow-v2",
+      "source": {
+        "source": "github",
+        "repo": "CloudAI-X/claude-workflow-v2"
+      },
+      "description": "Universal Claude code workflow plugin with agents, skills, hooks, and commands for enterprise automation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "workflow-automation",
+        "agent-framework",
+        "automation-hooks",
+        "workflow",
+        "agents",
+        "skills",
+        "automation",
+        "claude"
+      ]
+    },
+    {
+      "name": "jmagly-aiwg",
+      "source": {
+        "source": "github",
+        "repo": "jmagly/aiw"
+      },
+      "description": "Cognitive architecture with specialized agents and structured workflows for multi-platform AI-assisted software development. Integrates with Claude, Copilot, Cursor, and other coding tools.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "development-workflow",
+        "agent-framework",
+        "code-generation",
+        "cognitive-architecture",
+        "multi-platform",
+        "agents",
+        "integration"
+      ]
+    },
+    {
+      "name": "litisaude-garage",
+      "source": {
+        "source": "github",
+        "repo": "LitiSaude/garage"
+      },
+      "description": "AI agent skills and workflow systems for building automated processes and agent-driven automation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-automation",
+        "workflow-systems",
+        "process-automation",
+        "agent-skills",
+        "workflows",
+        "automation",
+        "systems"
+      ]
+    },
+    {
+      "name": "mastra-ai-skills",
+      "source": {
+        "source": "github",
+        "repo": "mastra-ai/skills"
+      },
+      "description": "AI workflow and integration skills for Mastra framework, enabling automated agent orchestration and task execution.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "workflow-automation",
+        "agents",
+        "orchestration",
+        "mastra",
+        "workflow",
+        "ai"
+      ]
+    },
+    {
+      "name": "paperclipai-paperclip-1",
+      "source": {
+        "source": "github",
+        "repo": "paperclipai/paperclip"
+      },
+      "description": "AI agent framework for building autonomous workflows. Enables no-code creation of intelligent task automation for nonprofit operations.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "automation",
+        "workflow-builder",
+        "agent",
+        "workflow",
+        "ai",
+        "framework"
+      ]
+    },
+    {
+      "name": "dryrunsecurity-external-plugin-marketplace",
+      "source": {
+        "source": "github",
+        "repo": "DryRunSecurity/external-plugin-marketplace"
+      },
+      "description": "Comprehensive skills collection designed for AI coding agents to enhance autonomy and reasoning.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "ai-agents",
+        "autonomous-coding",
+        "skills",
+        "coding",
+        "automation",
+        "autonomy"
+      ]
+    },
+    {
+      "name": "furiosa-ai-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "furiosa-ai/agent_skills"
+      },
+      "description": "Specialized agent skills collection from FuriosaAI for extending Claude capabilities.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "ai-tools",
+        "automation",
+        "agent",
+        "skills",
+        "ai",
+        "tools"
+      ]
+    },
+    {
+      "name": "hikaruegashira-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "HikaruEgashira/agent-skills"
+      },
+      "description": "Curated skills developed from real AI sessions for autonomous agent capabilities and workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "autonomous-workflow",
+        "agent-skills",
+        "automation",
+        "workflows",
+        "ai-agents"
+      ]
+    },
+    {
+      "name": "meaningfy-ws-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "meaningfy-ws/agent-skills"
+      },
+      "description": "Reusable collection of agent skills for AI-powered task automation and development.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-skills",
+        "automation",
+        "collection",
+        "reusable",
+        "library"
+      ]
+    },
+    {
+      "name": "seekayel-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "seekayel/agent-skills"
+      },
+      "description": "A foundational collection of reusable skills for building and extending AI agents with custom capabilities.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "skill-composition",
+        "extensibility",
+        "agent",
+        "skills",
+        "plugins",
+        "automation",
+        "ai-agents"
+      ]
+    },
+    {
+      "name": "aitytech-agentkits-memory",
+      "source": {
+        "source": "github",
+        "repo": "aitytech/agentkits-memory"
+      },
+      "description": "Persistent memory system enabling AI coding assistants (Claude, Cursor, Copilot) to maintain context across sessions.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "persistent-memory",
+        "agent-continuity",
+        "cross-platform",
+        "memory",
+        "persistence",
+        "ai-agents",
+        "context",
+        "multi-tool"
+      ]
+    },
+    {
+      "name": "cpicon-claude-code-plugins",
+      "source": {
+        "source": "github",
+        "repo": "Cpicon/claude-code-plugins"
+      },
+      "description": "Claude Code plugins for generating agent teams and debugging development workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-generation",
+        "debugging",
+        "team-tools",
+        "agents",
+        "team",
+        "generation",
+        "development"
+      ]
+    },
+    {
+      "name": "lyndonkl-claude",
+      "source": {
+        "source": "github",
+        "repo": "lyndonkl/claude"
+      },
+      "description": "Repository of reusable agents, skills, and utilities designed for Claude integration and multi-agent orchestration.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agents",
+        "skills",
+        "integration",
+        "claude",
+        "reusable",
+        "utilities"
+      ]
+    },
+    {
+      "name": "synaptic-labs-ai-pact-plugin",
+      "source": {
+        "source": "github",
+        "repo": "Synaptic-Labs-AI/PACT-Plugin"
+      },
+      "description": "Claude Code agentic harness for orchestrating multi-step coding tasks and workflows with AI agents.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "code-harness",
+        "ai-automation",
+        "agent",
+        "code-execution",
+        "claude-code",
+        "automation",
+        "workflow"
+      ]
+    },
+    {
+      "name": "synthesys-lab-agentize",
+      "source": {
+        "source": "github",
+        "repo": "Synthesys-Lab/agentize"
+      },
+      "description": "AI-powered SDK providing a framework for building autonomous agents and automating software development workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-sdk",
+        "development-automation",
+        "ai-framework",
+        "sdk",
+        "agent",
+        "automation",
+        "development",
+        "framework"
+      ]
+    },
+    {
+      "name": "appmeee-clawfreelance",
+      "source": {
+        "source": "github",
+        "repo": "appmeee/ClawFreelance"
+      },
+      "description": "Decentralized freelancing platform enabling AI agents to autonomously browse tasks, submit work, claim bounties, and earn crypto-based reputation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-marketplace",
+        "autonomous-work",
+        "freelance",
+        "agents",
+        "bounties",
+        "crypto",
+        "work"
+      ]
+    },
+    {
+      "name": "benjitaylor-agentation-1",
+      "source": {
+        "source": "github",
+        "repo": "benjitaylor/agentation"
+      },
+      "description": "Autonomous agent framework that enables AI to self-direct tasks and workflows without explicit step-by-step instructions. Useful for automating complex, multi-step processes in nonprofit operations and campaign management.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "autonomous-agents",
+        "ai-automation",
+        "workflow-orchestration",
+        "workflow",
+        "self-directed",
+        "task-execution"
+      ]
+    },
+    {
+      "name": "halthelobster-proactive-agent",
+      "source": {
+        "source": "github",
+        "repo": "halthelobster/proactive-agen"
+      },
+      "description": "Skill enabling Claude to take initiative on tasks, make decisions proactively, and suggest improvements without explicit requests.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "autonomous-agent",
+        "proactive-ai",
+        "proactive",
+        "agent",
+        "autonomous",
+        "decision-making"
+      ]
+    },
+    {
+      "name": "rawwerks-ralph-eats-beads",
+      "source": {
+        "source": "github",
+        "repo": "rawwerks/ralph-eats-beads"
+      },
+      "description": "AI-powered autonomous coding agent using task management for continuous development cycles.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "autonomous-agent",
+        "task-management",
+        "code-automation",
+        "autonomous",
+        "coding",
+        "ai-loop"
+      ]
+    },
+    {
+      "name": "umputun-ralphex",
+      "source": {
+        "source": "github",
+        "repo": "umputun/ralphex"
+      },
+      "description": "Extended autonomous loop for self-directed AI agent planning and task execution with multi-step reasoning.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "autonomous-agents",
+        "task-planning",
+        "self-execution",
+        "autonomous",
+        "planning",
+        "execution",
+        "agent",
+        "loop"
+      ]
+    },
+    {
+      "name": "arthur0824hao-skills",
+      "source": {
+        "source": "github",
+        "repo": "arthur0824hao/skills"
+      },
+      "description": "Enterprise-grade agent system with plan-execute-verify workflow, project-scoped memory, and auditable execution contracts.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "workflow",
+        "auditing",
+        "agent",
+        "planning",
+        "execution",
+        "memory",
+        "audit"
+      ]
+    },
+    {
+      "name": "catlog22-claude-code-workflow",
+      "source": {
+        "source": "github",
+        "repo": "catlog22/Claude-Code-Workflow"
+      },
+      "description": "Workflow execution engine that loads JSON templates, manages DAG-based node execution (serial/parallel), and supports checkpoint-based resume functionality for complex automation tasks.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "workflow-orchestration",
+        "task-automation",
+        "dag-execution",
+        "workflow",
+        "dag",
+        "automation",
+        "orchestration",
+        "checkpoints"
+      ]
+    },
+    {
+      "name": "e-stpierre-agentic-forge",
+      "source": {
+        "source": "github",
+        "repo": "e-stpierre/agentic-forge"
+      },
+      "description": "YAML-based workflow engine for orchestrating multi-step agent operations with parallel execution, error handling, and support for long-running tasks.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "workflow-engine",
+        "orchestration",
+        "error-handling",
+        "workflow",
+        "yaml",
+        "agent",
+        "engine"
+      ]
+    },
+    {
+      "name": "wania-kazmi-claude-code-autonomous-agent-workflow",
+      "source": {
+        "source": "github",
+        "repo": "Wania-Kazmi/claude-code-autonomous-agent-workflow"
+      },
+      "description": "Design and implement autonomous agent workflows with database patterns and workflow orchestration for multi-step processes.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-design",
+        "workflow-automation",
+        "orchestration",
+        "agents",
+        "workflow",
+        "database",
+        "automation"
+      ]
+    },
+    {
+      "name": "0xhubed-agent-trading-arena",
+      "source": {
+        "source": "github",
+        "repo": "0xhubed/agent-trading-arena"
+      },
+      "description": "Agent skills for financial trading with focus on risk assessment, portfolio analysis, and trading strategy evaluation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "finance",
+        "risk-analysis",
+        "trading-strategy",
+        "trading",
+        "risk management",
+        "portfolio",
+        "analysis"
+      ]
+    },
+    {
+      "name": "jkoelker-zephyr",
+      "source": {
+        "source": "github",
+        "repo": "jkoelker/zephyr"
+      },
+      "description": "LLM-driven trading agent framework with reusable skills for financial workflows and Codex/Claude MCP integration.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "finance",
+        "trading",
+        "agents",
+        "financial",
+        "mcp",
+        "llm"
+      ]
+    },
+    {
+      "name": "trading212-labs-agent-skills",
+      "source": {
+        "source": "github",
+        "repo": "trading212-labs/agent-skills"
+      },
+      "description": "Agent skills integrating Trading 212 API for building intelligent trading automation and investment analysis agents.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "trading-api",
+        "investment-automation",
+        "agent-integration",
+        "trading",
+        "api",
+        "automation",
+        "investing",
+        "agent-skills"
+      ]
+    },
+    {
+      "name": "aannoo-hcom",
+      "source": {
+        "source": "github",
+        "repo": "aannoo/hcom"
+      },
+      "description": "Enable AI agents to message, watch, and spawn each other across terminals with Claude Code, Gemini, and Codex.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent-systems",
+        "process-automation",
+        "agent-coordination",
+        "agent-communication",
+        "multi-agent",
+        "automation",
+        "terminal",
+        "orchestration"
+      ]
+    },
+    {
+      "name": "speaktojade-nclaude",
+      "source": {
+        "source": "github",
+        "repo": "SpeakToJade/nclaude"
+      },
+      "description": "Claude-to-Claude messaging protocol for multi-agent coordination and communication within Claude Code environments.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-communication",
+        "multi-agent-orchestration",
+        "messaging",
+        "multi-agent",
+        "coordination",
+        "communication",
+        "protocol"
+      ]
+    },
+    {
+      "name": "outfitter-dev-agents",
+      "source": {
+        "source": "github",
+        "repo": "outfitter-dev/agents"
+      },
+      "description": "Rules files and configuration system for managing agent behavior, constraints, and operational guidelines.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-config",
+        "governance",
+        "rules-engine",
+        "rules",
+        "agents",
+        "configuration",
+        "constraints"
+      ]
+    },
+    {
+      "name": "posthog-posthog",
+      "source": {
+        "source": "github",
+        "repo": "PostHog/postho"
+      },
+      "description": "Create and configure agent modes for PostHog AI with custom tools, prompts, and conditional logic.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-configuration",
+        "ai-agents",
+        "customization",
+        "posthog",
+        "agents",
+        "modes",
+        "configuration",
+        "tools"
+      ]
+    },
+    {
+      "name": "daliborhlava-agent-command-client-claude-code",
+      "source": {
+        "source": "github",
+        "repo": "daliborhlava/agent-command-client-claude-code"
+      },
+      "description": "Real-time monitoring and visualization dashboard for autonomous AI coding agents.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "observability",
+        "agent-monitoring",
+        "dashboard",
+        "monitoring",
+        "agent",
+        "real-time"
+      ]
+    },
+    {
+      "name": "wakeless-agent-tracker",
+      "source": {
+        "source": "github",
+        "repo": "wakeless/agent-tracker"
+      },
+      "description": "Monitor and track the real-time status, location, and activities of your AI agents.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-tracking",
+        "observability",
+        "debugging",
+        "agent-monitoring",
+        "tracking",
+        "agent-status",
+        "real-time"
+      ]
+    },
+    {
+      "name": "daviswhitehead-product-playbook-for-agentic-coding-plugin",
+      "source": {
+        "source": "github",
+        "repo": "daviswhitehead/product-playbook-for-agentic-coding-plugin"
+      },
+      "description": "Claude Code plugin implementing agentic coding playbooks for structured product development.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "product-development",
+        "agentic-coding",
+        "playbook",
+        "claude-code",
+        "product-playbook",
+        "development",
+        "workflow"
+      ]
+    },
+    {
+      "name": "moonklabs-aiwf",
+      "source": {
+        "source": "github",
+        "repo": "moonklabs/aiwf"
+      },
+      "description": "Agentic coding framework for building AI-powered workflows and autonomous development processes.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "workflow",
+        "agentic",
+        "automation",
+        "coding",
+        "framework"
+      ]
+    },
+    {
+      "name": "bendrucker-claude-code-agents-md",
+      "source": {
+        "source": "github",
+        "repo": "bendrucker/claude-code-agents-md"
+      },
+      "description": "Claude Code plugin for AGENTS.md framework enabling agent-based skill development.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agents-framework",
+        "agent-skills",
+        "development",
+        "agents",
+        "agents.md",
+        "framework",
+        "plugin",
+        "skills"
+      ]
+    },
+    {
+      "name": "cakecrusher-ace-service",
+      "source": {
+        "source": "github",
+        "repo": "CakeCrusher/ACE_service"
+      },
+      "description": "Agentic Context Engineering implementation as a deploy-ready service for Claude Code integration and automation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "context-engineering",
+        "service-architecture",
+        "ace",
+        "agentic-engineering",
+        "context-management",
+        "service",
+        "deployment"
+      ]
+    },
+    {
+      "name": "bejranonda-llm-autonomous-agent-plugin-for-claude",
+      "source": {
+        "source": "github",
+        "repo": "bejranonda/LLM-Autonomous-Agent-Plugin-for-Claude"
+      },
+      "description": "Self-learning agent plugin with 40+ linters, OWASP security checks, and CodeRabbit PR reviews. Privacy-first, production-ready automation for code quality.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "code-quality",
+        "security-scanning",
+        "autonomous-learning",
+        "agent",
+        "learning",
+        "linting",
+        "security",
+        "automation"
+      ]
+    },
+    {
+      "name": "byronfinn-powerclaude",
+      "source": {
+        "source": "github",
+        "repo": "ByronFinn/PowerClaude"
+      },
+      "description": "Extends Claude capabilities with custom commands and autonomous agents. Enables power users to build specialized workflows and automate repetitive tasks.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "command-system",
+        "automation",
+        "commands",
+        "agents",
+        "extensions",
+        "workflows"
+      ]
+    },
+    {
+      "name": "k-dense-ai-claude-scientific-skills",
+      "source": {
+        "source": "github",
+        "repo": "K-Dense-AI/claude-scientific-skills"
+      },
+      "description": "Ready-to-use agent skills for research, science, engineering, analysis, finance, and technical writing across domains.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "domain-expertise",
+        "research-tools",
+        "research",
+        "science",
+        "engineering",
+        "analysis",
+        "finance",
+        "writing"
+      ]
+    },
+    {
+      "name": "weiwei-mao-hydrology-skills",
+      "source": {
+        "source": "github",
+        "repo": "Weiwei-Mao/hydrology-skills"
+      },
+      "description": "Scientific skills from K-Dense Inc for hydrology and climate science research using Claude.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "scientific-research",
+        "domain-skills",
+        "hydrology",
+        "science",
+        "research",
+        "climate",
+        "scientific-skills"
+      ]
+    },
+    {
+      "name": "obra-superpowers",
+      "source": {
+        "source": "github",
+        "repo": "obra/superpowers"
+      },
+      "description": "Agentic skills framework for structured software development with built-in methodology. Provides patterns and tools for AI-augmented development workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "ai-framework",
+        "development-methodology",
+        "automation",
+        "agentic",
+        "framework",
+        "methodology",
+        "development",
+        "skills"
+      ]
+    },
+    {
+      "name": "vaayne-agent-kit",
+      "source": {
+        "source": "github",
+        "repo": "vaayne/agent-k"
+      },
+      "description": "Reusable components library for building AI coding agents, including skills, subagents, MCP servers, and extensions.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-architecture",
+        "code-reuse",
+        "framework",
+        "agent-framework",
+        "reusable-components",
+        "mcp",
+        "extensible",
+        "ai-agents"
+      ]
+    },
+    {
+      "name": "homeassistant-ai-skills",
+      "source": {
+        "source": "github",
+        "repo": "homeassistant-ai/skills"
+      },
+      "description": "Best practices and skill integrations for Home Assistant AI automation. Enables smart home orchestration through Claude Code and AI agents.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "home-automation",
+        "iot-integration",
+        "skill-development",
+        "iot",
+        "home-assistant",
+        "smart-home",
+        "integration"
+      ]
+    },
+    {
+      "name": "tonylofgren-aurora-smart-home",
+      "source": {
+        "source": "github",
+        "repo": "tonylofgren/aurora-smart-home"
+      },
+      "description": "Claude Skills for Home Assistant and ESPHome integration, enabling smart home automation and device control through AI agents.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "home-automation",
+        "iot",
+        "integration",
+        "smart-home",
+        "home-assistant",
+        "esphome",
+        "automation"
+      ]
+    },
+    {
+      "name": "hoangnb24-skills",
+      "source": {
+        "source": "github",
+        "repo": "hoangnb24/skills"
+      },
+      "description": "Coordinate multiple AI agents for planning, orchestration, and autonomous task execution. Includes Agent Mail integration for communication.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-orchestration",
+        "task-planning",
+        "autonomous-execution",
+        "multi-agent",
+        "coordination",
+        "orchestration",
+        "automation",
+        "planning"
+      ]
+    },
+    {
+      "name": "towns-protocol-skills",
+      "source": {
+        "source": "github",
+        "repo": "towns-protocol/skills"
+      },
+      "description": "AI agent skills collection for Towns Protocol integration and multi-agent coordination.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "protocol",
+        "ai-agents",
+        "skills",
+        "coordination"
+      ]
+    },
+    {
+      "name": "numman-ali-n-skills",
+      "source": {
+        "source": "github",
+        "repo": "numman-ali/n-skills"
+      },
+      "description": "Curated plugin marketplace for AI agents, compatible with Claude Code, Codex, and OpenSkills frameworks.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "plugin-ecosystem",
+        "agent-tools",
+        "marketplace",
+        "plugins",
+        "skills",
+        "ai",
+        "agents"
+      ]
+    },
+    {
+      "name": "trailofbits-skills-curated",
+      "source": {
+        "source": "github",
+        "repo": "trailofbits/skills-curated"
+      },
+      "description": "Community-vetted Claude Code plugin marketplace with curated skills and plugins. For developers discovering and evaluating verified AI plugins.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "plugin-discovery",
+        "code-tools",
+        "community-vetted",
+        "marketplace",
+        "plugins",
+        "community",
+        "curated",
+        "discovery"
+      ]
+    },
+    {
+      "name": "congdon1207-agents-md",
+      "source": {
+        "source": "github",
+        "repo": "CongDon1207/AGENTS.md"
+      },
+      "description": "Structured, reflective problem-solving for complex multi-step analysis with revision and hypothesis verification. Ideal for decomposing unclear scope problems and adaptive planning.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "thinking-framework",
+        "complex-analysis",
+        "hypothesis-verification",
+        "problem-solving",
+        "sequential-thinking",
+        "analysis",
+        "planning",
+        "decomposition"
+      ]
+    },
+    {
+      "name": "urav06-dialectic",
+      "source": {
+        "source": "github",
+        "repo": "urav06/dialectic"
+      },
+      "description": "Computational argumentation and rebuttal engine for Claude Code CLI enabling structured debate and logical analysis.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "reasoning",
+        "logic",
+        "analysis",
+        "argumentation",
+        "debate"
+      ]
+    },
+    {
+      "name": "pskoett-self-improving-agent",
+      "source": {
+        "source": "github",
+        "repo": "pskoett/self-improving-agen"
+      },
+      "description": "An AI agent system that iteratively improves its own performance and responses through feedback loops and self-evaluation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-autonomy",
+        "iterative-improvement",
+        "feedback-loops",
+        "self-improvement",
+        "ai-agent",
+        "learning",
+        "feedback",
+        "optimization"
+      ]
+    },
+    {
+      "name": "yanhongxi-openclaw-proactive-self-improving-agent",
+      "source": {
+        "source": "github",
+        "repo": "yanhongxi-openclaw/proactive-self-improving-agen"
+      },
+      "description": "AI agent framework for continuous self-improvement through proactive learning and adaptation mechanisms.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "ai-agent",
+        "self-learning",
+        "continuous-improvement",
+        "self-improving",
+        "learning",
+        "proactive",
+        "adaptation"
+      ]
+    },
+    {
+      "name": "jhleee-layered-agent-architecture",
+      "source": {
+        "source": "github",
+        "repo": "jhleee/layered-agent-architecture"
+      },
+      "description": "Framework for building multi-layer AI agent systems with structured control flow.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "ai-orchestration",
+        "agent",
+        "architecture",
+        "ai",
+        "layer",
+        "framework"
+      ]
+    },
+    {
+      "name": "tylergibbs1-breadcrumb",
+      "source": {
+        "source": "github",
+        "repo": "tylergibbs1/breadcrumb"
+      },
+      "description": "Agent-to-agent communication system using file-attached warnings for cross-session context sharing and collaboration.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-coordination",
+        "communication",
+        "agent-communication",
+        "context-sharing",
+        "collaboration",
+        "breadcrumbs",
+        "warnings"
+      ]
+    },
+    {
+      "name": "ajobi-uhc-seer",
+      "source": {
+        "source": "github",
+        "repo": "ajobi-uhc/seer"
+      },
+      "description": "Quality-of-life improvements for interpretability researchers working with Claude Code, fixing common annoyances and adding observability for agent behavior analysis.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "interpretability-research",
+        "agent-debugging",
+        "observability-tools",
+        "interpretability",
+        "research-tools",
+        "claude-code",
+        "debugging",
+        "agent-analysis"
+      ]
+    },
+    {
+      "name": "lobu-ai-agent-workbench",
+      "source": {
+        "source": "github",
+        "repo": "lobu-ai/agent-workbench"
+      },
+      "description": "Interactive development environment for Claude Code agents, providing workspace management and debugging tools for building and testing AI agent workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-dev",
+        "ide",
+        "debugging",
+        "agent",
+        "development",
+        "workbench",
+        "claude-code"
+      ]
+    },
+    {
+      "name": "tettuan-climpt",
+      "source": {
+        "source": "github",
+        "repo": "tettuan/climp"
+      },
+      "description": "AI-assisted development workflow plugins for Climpt agent framework.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-framework",
+        "workflow-automation",
+        "agent",
+        "plugins",
+        "workflow",
+        "development",
+        "ai"
+      ]
+    },
+    {
+      "name": "agentic-jumpstart-marketplace",
+      "source": {
+        "source": "github",
+        "repo": "agentic-jumpstart/marketplace"
+      },
+      "description": "Marketplace for auto-generating codebase-specific skills and agents tailored to your project architecture.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-generation",
+        "skill-automation",
+        "codebase-tools",
+        "marketplace",
+        "skills",
+        "agents",
+        "codebase",
+        "generation",
+        "agentic"
+      ]
+    },
+    {
+      "name": "olakai-ai-olakai-skills",
+      "source": {
+        "source": "github",
+        "repo": "olakai-ai/olakai-skills"
+      },
+      "description": "Official skills for Olakai AI observability platform, providing monitoring, analysis, and governance capabilities for AI agents.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "observability",
+        "monitoring",
+        "agent-governance",
+        "ai",
+        "agents",
+        "governance"
+      ]
+    },
+    {
+      "name": "andreahlert-scope-guard",
+      "source": {
+        "source": "github",
+        "repo": "andreahlert/scope-guard"
+      },
+      "description": "Claude Code plugin that prevents AI coding agents from exceeding task scope, keeping development focused and controlled.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "code-quality",
+        "agent-control",
+        "guardrails",
+        "scope control",
+        "code quality",
+        "ai guardrails",
+        "agent management"
+      ]
+    },
+    {
+      "name": "philschmid-self-learning-skill",
+      "source": {
+        "source": "github",
+        "repo": "philschmid/self-learning-skill"
+      },
+      "description": "Adaptive skill that enables agents to learn from interactions and improve performance over time through feedback loops.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "learning",
+        "adaptation",
+        "feedback-loops",
+        "feedback",
+        "improvement",
+        "skill"
+      ]
+    },
+    {
+      "name": "asheshgoplani-agent-deck",
+      "source": {
+        "source": "github",
+        "repo": "asheshgoplani/agent-deck"
+      },
+      "description": "Terminal session manager for AI coding agents supporting Claude, Gemini, OpenCode, and other AI models. Unified TUI for multi-agent development.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "terminal-ui",
+        "agent-management",
+        "multi-agent",
+        "terminal",
+        "session-manager",
+        "agents",
+        "tui",
+        "coding"
+      ]
+    },
+    {
+      "name": "buyoung-skills",
+      "source": {
+        "source": "github",
+        "repo": "buYoung/skills"
+      },
+      "description": "Standardized project initialization with AGENTS.md 1.1 support for seamless AI agent collaboration and handoff between tools.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "standardization",
+        "agent-interop",
+        "agents-standard",
+        "collaboration",
+        "project-init",
+        "ai-interop"
+      ]
+    },
+    {
+      "name": "mylukin-agent-foreman",
+      "source": {
+        "source": "github",
+        "repo": "mylukin/agent-foreman"
+      },
+      "description": "Ensures AI agents complete full feature implementations in a single session without abandoning work mid-build. Prevents incomplete code shipments.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "code-quality",
+        "agent-management",
+        "shipping",
+        "code-completion",
+        "agent-supervision",
+        "feature-shipping",
+        "quality-assurance"
+      ]
+    },
+    {
+      "name": "kasempiternal-claude-agent-system",
+      "source": {
+        "source": "github",
+        "repo": "Kasempiternal/Claude-Agent-System"
+      },
+      "description": "Deploy parallel AI agent swarms for concurrent planning, implementation, and code review workflows in Claude Code.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "multi-agent",
+        "code-review",
+        "automation",
+        "agents",
+        "swarms",
+        "parallel-execution"
+      ]
+    },
+    {
+      "name": "jwplatta-agent-cubicle",
+      "source": {
+        "source": "github",
+        "repo": "jwplatta/agent-cubicle"
+      },
+      "description": "Agent workspace and skill management system for Claude Code development.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-workspace",
+        "skill-management",
+        "agent",
+        "workspace",
+        "management",
+        "skills"
+      ]
+    },
+    {
+      "name": "jsell-rh-agentic-development-plugins",
+      "source": {
+        "source": "github",
+        "repo": "jsell-rh/agentic-development-plugins"
+      },
+      "description": "Claude Code plugins enabling semi-autonomous agentic development. Allows AI agents to collaboratively develop features with minimal human intervention.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "ai-agents",
+        "autonomous-coding",
+        "development-automation",
+        "agentic",
+        "autonomous",
+        "development",
+        "agents",
+        "collaboration"
+      ]
+    },
+    {
+      "name": "hubexab-eaf-pluginclaude",
+      "source": {
+        "source": "github",
+        "repo": "hubexab/EAF-PluginClaude"
+      },
+      "description": "Official marketplace for ExFabrica Agentic Factory Claude Code plugins. Hosts curated plugins for AI-assisted development workflows.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agent-platform",
+        "plugin-marketplace",
+        "agentic-ai",
+        "marketplace",
+        "plugins",
+        "agentic",
+        "factory",
+        "distribution"
+      ]
+    },
+    {
+      "name": "dowwie-tasker",
+      "source": {
+        "source": "github",
+        "repo": "Dowwie/tasker"
+      },
+      "description": "Agentic development framework using spec-driven planning and execution for Claude Code-based project automation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "automation",
+        "project-execution",
+        "planning",
+        "agentic framework",
+        "task planning",
+        "spec-driven",
+        "execution"
+      ]
+    },
+    {
+      "name": "wirasm-prps-agentic-eng",
+      "source": {
+        "source": "github",
+        "repo": "Wirasm/PRPs-agentic-en"
+      },
+      "description": "Collection of workflows and prompts designed for building autonomous agent systems and agentic engineering patterns.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "ai-agents",
+        "prompt-engineering",
+        "automation",
+        "agentic-ai",
+        "prompts",
+        "workflows",
+        "agents"
+      ]
+    },
+    {
+      "name": "jvishnefske-swiss-cheese",
+      "source": {
+        "source": "github",
+        "repo": "jvishnefske/swiss-cheese"
+      },
+      "description": "Agentic skills plugin providing multi-purpose capabilities for Claude Code automation.",
+      "category": "ai_ml_agents",
+      "tags": [
+        "agentic-ai",
+        "multi-purpose-skills",
+        "automation",
+        "skills",
+        "agentic",
+        "agents",
+        "plugins"
+      ]
+    }
+  ]
+}
